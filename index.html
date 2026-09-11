@@ -1,0 +1,41 @@
+<!doctype html>
+<!-- 
+  ==============================================================================
+  INDEX.HTML - ENTRY POINT UTAMA APLIKASI WEB
+  ==============================================================================
+  File ini adalah satu-satunya file HTML dalam aplikasi Single Page Application (SPA).
+  Seluruh komponen React akan "disuntikkan" ke dalam tag <div id="root"></div>.
+-->
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    
+    <!-- Favicon: Ikon dompet kecil berwarna hijau di tab browser -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2310b981' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><rect width='20' height='14' x='2' y='5' rx='2'/><line x1='2' x2='22' y1='10' y2='10'/></svg>" />
+    
+    <!-- Meta Viewport: Wajib ada agar tampilan otomatis responsif dan pas di layar ponsel/HP -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    
+    <!-- 🟢 BOLEH DIUBAH: Judul yang tampil pada tab browser -->
+    <title>DompetPintar - Dashboard Pemantau Keuangan Pribadi</title>
+    
+    <!-- Memuat Font Google "Plus Jakarta Sans" agar tampilan antarmuka terlihat modern -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  </head>
+  
+  <body class="bg-slate-950 text-slate-100 font-['Plus_Jakarta_Sans',sans-serif]">
+    <!-- 
+      🔴 JANGAN HAPUS DIV INI:
+      React menggunakan div id="root" ini sebagai wadah utama untuk menampilkan seluruh UI.
+    -->
+    <div id="root"></div>
+    
+    <!-- 
+      🔴 JANGAN HAPUS SCRIPT INI:
+      Script ini menghubungkan HTML dengan kode JavaScript React di /src/main.jsx.
+    -->
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

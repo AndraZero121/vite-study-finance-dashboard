@@ -1,0 +1,53 @@
+/*
+  ==============================================================================
+  INDEX.CSS - GAYA TAMPILAN GLOBAL (TAILWIND CSS V4)
+  ==============================================================================
+  Di Tailwind CSS versi 4, seluruh konfigurasi CSS menjadi sangat bersih dan ringkas.
+  
+  🔴 PENTING (JANGAN DIHAPUS):
+  Baris `@import "tailwindcss";` di bawah ini adalah instruksi wajib yang memuat
+  seluruh utilitas kelas Tailwind CSS (seperti flex, grid, text-center, bg-red-500, dll).
+  Tanpa baris ini, seluruh tampilan web Anda akan polos tanpa styling.
+  ==============================================================================
+*/
+@import "tailwindcss";
+
+/* 
+  @layer base: Digunakan untuk memberikan gaya dasar (default) ke elemen HTML body 
+*/
+@layer base {
+  body {
+    /* 
+      @apply: Memasukkan kelas Tailwind ke dalam selektor body:
+      - bg-slate-950   : Latar belakang warna hitam kebiruan modern (dark mode fintech)
+      - text-slate-100  : Warna teks putih lembut agar nyaman dibaca di mata
+      - antialiased     : Menghaluskan tepi font agar tidak patah-patah
+      - min-h-screen    : Memastikan tinggi halaman minimal setinggi layar penuh perangkat
+      - selection:...   : Mengubah warna highlight saat teks diblok/diseleksi oleh mouse
+    */
+    @apply bg-slate-950 text-slate-100 antialiased min-h-screen selection:bg-emerald-500/30 selection:text-emerald-200;
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  }
+}
+
+/* 
+  🟢 KUSTOMISASI TAMBAHAN (OPSIONAL):
+  Membuat scrollbar browser terlihat lebih tipis dan rapi dengan tema gelap fintech.
+*/
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #090d16;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1e293b;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #334155;
+}

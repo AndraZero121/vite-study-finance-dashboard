@@ -61,7 +61,7 @@ Pastikan di komputer Anda sudah terpasang salah satu dari:
 ### Langkah 1: Masuk ke Folder Proyek
 Buka terminal / command prompt, lalu arahkan ke folder proyek ini:
 ```bash
-cd /home/shiroko/workspace/dev/vite/finance-dashboard
+cd /any/path/to/your/finance-dashboard
 ```
 
 ---
@@ -86,7 +86,7 @@ npm install
 
 Dengan **Bun**:
 ```bash
-bun run dev
+bun dev
 ```
 
 Dengan **NPM**:

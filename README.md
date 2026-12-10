@@ -1,4 +1,4 @@
-# 💰 DompetPintar - Dashboard Pemantau Keuangan Pribadi
+# 💰 Finance Dashboard - Learn Vite by making Dashboard
 
 Selamat datang di proyek **DompetPintar**! Proyek ini adalah sebuah sistem mockup frontend *Dashboard Pemantau Keuangan Pribadi* yang dirancang **khusus untuk pemula** yang ingin mempelajari ekosistem modern web development: **React 19**, **Vite 8**, **Tailwind CSS v4**, **Chart.js**, dan operasi **CRUD** menggunakan **Dummy REST API**.
 
